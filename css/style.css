@@ -1,0 +1,111 @@
+body {
+  font-family: Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  background:white;
+  
+}
+
+
+header {
+  background: #004080;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+
+  text-align:left;
+  
+}
+
+nav{
+  color:black;
+  margin: 0 10px;
+  text-decoration:wavy;
+}
+
+.slider {
+  text-align: center;
+  padding: 20px;
+  
+}
+
+.wowslider {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+.slides {
+  display: flex;
+  width: 300%;
+  animation: slider 3s infinite;
+  transition: transform 0.5s;
+}
+.slides img {
+  width: 100vw;
+  height: 400px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+@keyframes slider {
+  0% { transform: translateX(0%); }
+  33% { transform: translateX(-100vw); }
+  66% { transform: translateX(-200vw); }
+  100% { transform: translateX(0%); }
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  text-align: center;
+  border-radius: 8px;
+}
+
+form {
+  max-width: 400px;
+  margin: 20px auto;
+  background: rgb(233, 226, 45);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+form label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+
+header .logo { display: flex;  }
+
+
+
+.video-section {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.sidebar {
+  background-color:aquamarine;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
